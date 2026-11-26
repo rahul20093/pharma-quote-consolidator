@@ -1,0 +1,7 @@
+quote_id,batch_id,submitted_by,supplier_id,supplier_name,supplier_country,material_code,material_name,unit_price_usd,min_order_qty,discount_pct,gross_order_value,net_order_value,valid_until,processed_at
+QT-5001,QB-2026-11-01,North Procurement Desk,SUP-8821,Apex Pharma Ingredients Ltd,India,MAT-ALB-01,Albumin Human 20% Sol,120.5,200,5.0,24100.0,22895.0,2026-12-31,2026-11-26 15:01:43
+QT-5002,QB-2026-11-01,North Procurement Desk,SUP-4402,BioSynth Global Logistics,USA,MAT-INS-02,Recombinant Human Insulin,450.0,100,0.0,45000.0,45000.0,2026-12-15,2026-11-26 15:01:43
+QT-5003,QB-2026-11-01,North Procurement Desk,SUP-3105,ChemCore Excipients Pvt Ltd,Germany,MAT-EXC-04,Microcrystalline Cellulose,12.0,1000,10.0,12000.0,10800.0,2027-01-15,2026-11-26 15:01:43
+QT-5004,QB-2026-11-02,South Procurement Desk,SUP-7710,SterileFill Packaging Corp,India,MAT-PKG-12,Blister Aluminum Foil,4.5,2500,8.0,11250.0,10350.0,2026-12-20,2026-11-26 15:01:43
+QT-5005,QB-2026-11-02,South Procurement Desk,SUP-8821,Apex Pharma Ingredients Ltd,India,MAT-PAR-05,Paracetamol Active Powder,18.75,500,0.0,9375.0,9375.0,2027-01-31,2026-11-26 15:01:43
+QT-5006,QB-2026-11-03,West Procurement Desk,SUP-9901,Zenith Fine Chemicals,UNKNOWN,MAT-BIO-12,Monoclonal Antibodies,620.0,50,12.0,31000.0,27280.0,2027-02-15,2026-11-26 15:01:43

@@ -1,0 +1,19 @@
+2026-11-26 20:28:39,897 [INFO] Pipeline started
+2026-11-26 20:28:39,900 [INFO] Found 3 JSON files
+2026-11-26 20:28:39,901 [INFO] Processing file: quote_batch_1.json
+2026-11-26 20:28:39,904 [INFO] Processing file: quote_batch_2.json
+2026-11-26 20:28:39,905 [WARNING] Duplicate quote skipped: QT-5002
+2026-11-26 20:28:39,907 [INFO] Processing file: quote_batch_3.json
+2026-11-26 20:28:39,907 [WARNING] Duplicate quote skipped: QT-5001
+2026-11-26 20:28:39,911 [INFO] CSV file created successfully: C:\Users\Rahul\OneDrive\Desktop\agilisium\Tasks\pharma-quote-consolidator\data\output\consolidated_quotes.csv
+2026-11-26 20:28:39,912 [INFO] Pipeline completed
+2026-11-26 20:31:43,639 [INFO] Pipeline started
+2026-11-26 20:31:43,641 [INFO] Found 3 JSON files
+2026-11-26 20:31:43,653 [INFO] Processing file: quote_batch_1.json
+2026-11-26 20:31:43,661 [INFO] Processing file: quote_batch_2.json
+2026-11-26 20:31:43,663 [WARNING] Duplicate quote skipped: QT-5002
+2026-11-26 20:31:43,666 [INFO] Processing file: quote_batch_3.json
+2026-11-26 20:31:43,666 [WARNING] Duplicate quote skipped: QT-5001
+2026-11-26 20:31:43,669 [INFO] CSV file created successfully: C:\Users\Rahul\OneDrive\Desktop\agilisium\Tasks\pharma-quote-consolidator\data\output\consolidated_quotes.csv
+2026-11-26 20:31:43,669 [INFO] Summary: files_scanned=3, quotes_read=8, duplicates_skipped=2, unique_quotes_written=6
+2026-11-26 20:31:43,671 [INFO] Pipeline completed
